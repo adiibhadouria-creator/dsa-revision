@@ -1,5 +1,4 @@
 Eulerian Circuit/Path 
-Works in Undirected Graph even if it is cyclic
 Conditions to be satisfied: (i) All edges should be visited once
                             (ii) Start and end are same
 Key point:-If all nodes of graph has even incidents then it is a eulerian circuit.
@@ -11,3 +10,10 @@ Key point:-all nodes of graph has even incidents except start & end node.
 
 Reason for using degree -> cause if there are even degree that means from one side you come, and leave to another side but if you have odd degree 
                             then you come and can't go anywhere . This stops it from creating a eulerian circuit.
+
+
+//For finding start and end of eulerian path in directed graph
+1.See if all nodes have indegree[node] == outdegree[node] that means it is a eulerian circuit . then return any path all are eulerian
+2.Source : outdegree[node] - indegree[node] = 1;
+3.Destination : indegree[node] - outdegree[node] =1 ;
+4. All other nodes : indegree[node] == outdegree[node]
