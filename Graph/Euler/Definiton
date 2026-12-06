@@ -7,3 +7,7 @@ Key point:-If all nodes of graph has even incidents then it is a eulerian circui
 Semi-Eulerian Path
 Conditions to be satisfied: (i) All edges should be visited once
 Key point:-all nodes of graph has even incidents except start & end node.
+
+
+Reason for using degree -> cause if there are even degree that means from one side you come, and leave to another side but if you have odd degree 
+                            then you come and can't go anywhere . This stops it from creating a eulerian circuit.
