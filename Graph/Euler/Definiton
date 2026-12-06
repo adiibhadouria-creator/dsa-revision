@@ -1,0 +1,9 @@
+Eulerian Circuit/Path 
+Works in Undirected Graph even if it is cyclic
+Conditions to be satisfied: (i) All edges should be visited once
+                            (ii) Start and end are same
+Key point:-If all nodes of graph has even incidents then it is a eulerian circuit.
+
+Semi-Eulerian Path
+Conditions to be satisfied: (i) All edges should be visited once
+Key point:-all nodes of graph has even incidents except start & end node.
